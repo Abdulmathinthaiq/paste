@@ -1,0 +1,4 @@
+com\example\pastebin\repository\PasteRepository.class
+com\example\pastebin\PastebinApplication.class
+com\example\pastebin\entity\Paste.class
+com\example\pastebin\service\PasteService.class
